@@ -3,7 +3,7 @@ SECoP RFCs
 
 RFCs are the primary mechanism for further development of SECoP.  Everyone in
 the community is welcome to create a new RFC for the committee to discuss, see
-:ref:`rfc-001` for details.
+:ref:`rfc-000` for details.
 
 .. toctree::
 

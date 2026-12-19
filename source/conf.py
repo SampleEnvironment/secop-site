@@ -83,6 +83,10 @@ html_css_files = [
     'custom.css',
 ]
 
+html_js_files = [
+    'rfc-filter.js',
+]
+
 html_theme_options = {
     'logo': {
         'image_light': 'logo.svg',

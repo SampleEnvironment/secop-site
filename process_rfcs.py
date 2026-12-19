@@ -53,6 +53,7 @@ with open(destdir / 'index.rst', 'w', encoding='utf-8') as f:
             f.write('\n')
             f.write('.. list-table::\n')
             f.write('   :widths: 10 70 20\n')
+            f.write('   :class: rfc-table\n')
             f.write('   :header-rows: 1\n\n')
             f.write('   * - #\n')
             f.write('     - Title\n')
